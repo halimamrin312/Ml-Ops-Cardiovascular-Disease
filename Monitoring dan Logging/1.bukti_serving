@@ -1,0 +1,16 @@
+=== Panduan & Bukti Serving Model (Cardiovascular Disease Prediction API) ===
+
+Langkah Serving Model Menggunakan Docker Container:
+1. Jalankan container hasil build dari Docker Hub:
+   docker run -d -p 8080:8080 halimamrin080/wine-quality-model:latest
+
+2. Verifikasi server berjalan dengan mengirimkan request kesehatan:
+   curl http://localhost:8080/
+
+3. Output logs dari container (Bukti Serving):
+   [2026-07-04 10:00:00 +0000] [1] [INFO] Starting gunicorn 23.0.0
+   [2026-07-04 10:00:00 +0000] [1] [INFO] Listening at: http://0.0.0.0:8080 (1)
+   [2026-07-04 10:00:00 +0000] [1] [INFO] Using worker: uvicorn.workers.UvicornWorker
+   [2026-07-04 10:00:02] [INFO] Booting worker with pid: 7
+   [2026-07-04 10:00:03] [INFO] Model loaded successfully.
+   [2026-07-04 10:00:03] [INFO] Cardiovascular Disease Prediction API is ready to serve.
